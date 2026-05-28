@@ -54,7 +54,7 @@ Oceń ten trening.`;
 
   try {
     const response = await anthropic.messages.create({
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-5',
       max_tokens: 1000,
       system: toneInstruction + ' Mów po polsku. Maksymalnie 4-5 zdań. Bądź konkretny.',
       messages: [{ role: 'user', content: userMsg }]
@@ -83,7 +83,7 @@ app.post('/chat', async (req, res) => {
 
   try {
     const response = await anthropic.messages.create({
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-5',
       max_tokens: 500,
       system: systemPrompt,
       messages
