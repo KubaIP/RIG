@@ -8,13 +8,7 @@ const PORT = process.env.PORT || 3000;
 // Klucz API z zmiennej środowiskowej Render.com
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 
-app.use(cors({
-  origin: [
-    'https://verdant-brigadeiros-983ef4.netlify.app',
-    'http://localhost:8080',
-    'http://127.0.0.1:8080'
-  ]
-}));
+app.use(cors());
 app.use(express.json());
 
 // Health check
